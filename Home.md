@@ -12,3 +12,6 @@ It should output input.
 `git rm --cached -r .`
 `git reset --hard`
 
+Set PAT on git:
+``git remote set-url origin https://<your-PAT>@github.com/username/repository.git``
+
